@@ -16,10 +16,10 @@ How is the controller board connected to the host? -> 1) USB
 Make sure to select the correct MCU -> 1) /dev/serial/by-id/BLAAAAAAAAAAAAAAH
 Continue -> Y```
 
-[[images/install/kiauh_select_controller.PNG|alt=kiauhstartselect]]
+<!--- [[images/install/kiauh_select_controller.PNG|alt=kiauhstartselect]]  We might include this later on -->
 
 Die Firmware wird nun geflashed und ein paar Sekunde später ist es Zeit kiau zu verlassen.
-[[images/install/kiauh_flash_successful.PNG|alt=flashsuccessful]]
+<!--- [[images/install/kiauh_flash_successful.PNG|alt=flashsuccessful]]  We might include this later on -->
 
 Wenn du einen (oder mehrere) ADXL345 verwenden willst, haben wir noch etwas Arbeit auf der shell vor uns - wenn nicht,
 überspring einfach die nächsten Zeilen :)
@@ -32,7 +32,7 @@ make menuconfig
 ```
 
 Hier beim Microcontroller Linux process auswählen:
-[[images/install/kiauh_flash_successful.PNG|alt=flashsuccessful]]
+[[images/install/make_menuconfig_rpi_mcu.PNG|alt=rpi_mcu]]
 Mit `Q` verlassen und folgende Kommandos ausführen um die rpi mcu zu flashen:
 
 Sicherstellen, dass dein `pi` user in der Gruppe `tty` ist:
