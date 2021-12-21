@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/hampusborgos/country-flags/main/png100px/gb-nir.png" width="80">
+<img src="/images/flags/gb.png" width="80">
 
 ## 🎡 Setup
 
@@ -17,7 +17,7 @@
 * **[👪 Wiki ToDo list](ToDo)**
 
 ***
-<img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/de.png" width="80">
+<img src="/images/flags/de.png" width="80">
 
 ## 🎡 Einrichtung
 
