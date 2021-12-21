@@ -12,12 +12,12 @@ git clone https://github.com/th33xitus/kiauh.git
 
 And we start with the following command `./kiauh/kiauh.sh` showing us this screen:
 
-[[../blob/main/images/kiauh_first_start.PNG|alt=kiauhfirststart]]
+[[images/install/kiauh_first_start.PNG|alt=kiauhfirststart]]
 
 On first start nothing is installed what can be seen on the kiauh screen.
 We now can install one by one klipper, moonraker and the GUI (in this tutoria fluidd) via selecting the corresponding menues.
 
-[[../blob/main/images/kiauh_install_menu.PNG|alt=kiauinstallmenu]]
+[[images/install/kiauh_install_menu.PNG|alt=kiauinstallmenu]]
 
 kiauh is asking us where the configurations are located and we do not change the proposed value `/home/pi/klipper_config`.
 So we press Enter and answer the question `Set config directory to...` with `Y`. Next question is about the quantity of
@@ -26,7 +26,7 @@ Klipper will now be downloaded and dependencies will be installed (Time to get s
 
 If all went well we are back in the installation menu and we can continue with installing moonraker.
 
-[[../blob/main/images/kiauh_install_moonraker.PNG|alt=kiauhinstallmoonraker]]
+[[images/install/kiauh_install_moonraker.PNG|alt=kiauhinstallmoonraker]]
 
 kiauh is checking the installed python version and the answer regarding the moonraker instance is `Y`. As before it´s time
 watch the download and installation of moonraker and dependencies (Time to enjoy a sip of coffee :))
@@ -34,7 +34,7 @@ watch the download and installation of moonraker and dependencies (Time to enjoy
 And we are back in the installation menu again. Now we choose our GUI (fluidd, selection 4) and again
 several packages are being downloaded and installed.
 
-[[../blob/main/images/kiau_install_fluidd.PNG|alt=kiauhinstallfluidd]]
+[[images/install/kiau_install_fluidd.PNG|alt=kiauhinstallfluidd]]
 
 As we are using our own configuration package we can safely answer `N` to the next question (macros are already there).
 fluidd will be downloaded and installed and we are back in the installation menu once again.

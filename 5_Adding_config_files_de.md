@@ -14,7 +14,7 @@ Im Fall eines Prusa (Clone) ist es `/dev/serial/by-id/usb-Prusa_Research__prusa3
 
 Wir öffnen also die Date mittels `nano klipper_config/mcu.cfg`
 
-[[../blob/main/images/nano_mcu_cfg.PNG|alt=nanomcucfg]]
+[[images/install/nano_mcu_cfg.PNG|alt=nanomcucfg]]
 
 und ändern die Zeile `serial:` auf folgenden Wert:
 

@@ -1,10 +1,10 @@
 # Klipper firmware erstellen und flashen
 
 Natürlich macht uns kiauh auch hier das Leben einfacher. Wir wechseln ins Advanced Menü
-[[../blob/main/images/kiauh_advanced_menu.PNG|alt=kiauhadvanced]]
+[[images/install/kiauh_advanced_menu.PNG|alt=kiauhadvanced]]
 
 Dort wählen wir "Build & flash", stellen die Werte so ein wie hier
-[[../blob/main/images/make_menuconfig.PNG|alt=kiauhmakemenuconfig]]
+[[images/install/make_menuconfig.PNG|alt=kiauhmakemenuconfig]]
 gezeigt und verlassen mit Q die Auswahl.
 Nun dauert es einen kleinen Moment, da die Firmware neu kompiliert wird.
 
@@ -15,10 +15,10 @@ How is the controller board connected to the host? -> 1) USB
 Make sure to select the correct MCU -> 1) /dev/serial/by-id/BLAAAAAAAAAAAAAAH
 Continue -> Y```
 
-[[../blob/main/images/kiauh_select_controller.PNG|alt=kiauhstartselect]]
+[[images/install/kiauh_select_controller.PNG|alt=kiauhstartselect]]
 
 Die Firmware wird nun geflashed und ein paar Sekunde später ist es Zeit kiau zu verlassen.
-[[../blob/main/images/kiauh_flash_successful.PNG|alt=flashsuccessful]]
+[[images/install/kiauh_flash_successful.PNG|alt=flashsuccessful]]
 
 Wenn du einen (oder mehrere) ADXL345 verwenden willst, haben wir noch etwas Arbeit auf der shell vor uns - wenn nicht,
 überspring einfach die nächsten Zeilen :)
@@ -31,7 +31,7 @@ make menuconfig
 ```
 
 Hier beim Microcontroller Linux process auswählen:
-[[../blob/main/images/kiauh_flash_successful.PNG|alt=flashsuccessful]]
+[[images/install/kiauh_flash_successful.PNG|alt=flashsuccessful]]
 Mit `Q` verlassen und folgende Kommandos ausführen um die rpi mcu zu flashen:
 
 Sicherstellen, dass dein `pi` user in der Gruppe `tty` ist:

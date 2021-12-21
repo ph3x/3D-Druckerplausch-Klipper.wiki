@@ -15,7 +15,7 @@ is `/dev/serial/by-id/usb-Prusa_Research__prusa3d.com__Original_Prusa_i3_MK3-if0
 
 Open up the file using e.g. `nano klipper_config/mcu.cfg`
 
-[[../blob/main/images/nano_mcu_cfg.PNG|alt=nanomcucfg]]
+[[images/install/nano_mcu_cfg.PNG|alt=nanomcucfg]]
 
 and replace the line `serial:` with the following:
 

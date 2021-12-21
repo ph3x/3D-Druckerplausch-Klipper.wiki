@@ -1,10 +1,10 @@
 # Creating and flashing the Klipper firmware
 
 kiauh is helping us out here again. We move to the advanced menu
-[[../blob/main/images/kiauh_advanced_menu.PNG|alt=kiauhadvanced]]
+[[images/install/kiauh_advanced_menu.PNG|alt=kiauhadvanced]]
 
 There we select "Build & flash", configure the settings according to the screenshot
-[[../blob/main/images/make_menuconfig.PNG|alt=kiauhmakemenuconfig]]
+[[images/install/make_menuconfig.PNG|alt=kiauhmakemenuconfig]]
 and leave the selection with Q key.
 A few moments later the firmware has been built and is ready to flash.
 
@@ -17,10 +17,10 @@ Make sure to select the correct MCU -> 1) /dev/serial/by-id/usb-Prusa_Research__
 Continue -> Y
 ```
 
-[[../blob/main/images/kiauh_select_controller.PNG|alt=kiauhstartselect]]
+[[images/install/kiauh_select_controller.PNG|alt=kiauhstartselect]]
 
 The flash is now in progress and a few seconds later it´s all done and time to exit kiau.
-[[../blob/main/images/kiauh_flash_successful.PNG|alt=flashsuccessful]]
+[[images/install/kiauh_flash_successful.PNG|alt=flashsuccessful]]
 
 If you plan to setup ADXL345 you have to do some work on the shell - if not just skip the next lines :)
 
@@ -32,7 +32,7 @@ make menuconfig
 ```
 
 Select the setting according to the screenshot
-[[../blob/main/images/kiauh_flash_successful.PNG|alt=flashsuccessful]]
+[[images/install/kiauh_flash_successful.PNG|alt=flashsuccessful]]
 Exit with `Q` and issue the following commands to get the RPi mcu flashed:
 
 Make sure your pi user is a member of the tty group:

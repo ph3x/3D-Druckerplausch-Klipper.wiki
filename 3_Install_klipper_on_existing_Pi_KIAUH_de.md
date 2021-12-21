@@ -12,13 +12,13 @@ git clone https://github.com/th33xitus/kiauh.git
 
 Danach wird kiauh mittels `./kiauh/kiauh.sh` gestartet und es erscheint folgende Bildschirm:
 
-[[../blob/main/images/kiauh_first_start.PNG|alt=kiauhfirststart]]
+[[images/install/kiauh_first_start.PNG|alt=kiauhfirststart]]
 
 Beim ersten Start ist natürlich noch nichts installiert, worauf uns kiauh auch hinweist.
 Im Menü Install können wir jetzt der Reihe nach klipper, moonraker und das GUI (in diesem
 fall fluidd) installieren. Dazu einfach die einzelnen Punkte anwählen.
 
-[[../blob/main/images/kiauh_install_menu.PNG|alt=kiauinstallmenu]]
+[[images/install/kiauh_install_menu.PNG|alt=kiauinstallmenu]]
 
 Bei der installation von klipper werden wir nach dem config Verzeichnis gefragt, dies lassen
 wir auf dem vorgeschlagenen Wert (/home/pi/klipper_config), drücken `Enter` und bestätigen die
@@ -30,7 +30,7 @@ Kaffee zu machen :))
 Wenn alles geklappt hat, finden wir uns im Installationsmenü wieder. Dann geht´s weiter mit
 Moonraker unter Punkt 2
 
-[[../blob/main/images/kiauh_install_moonraker.PNG|alt=kiauhinstallmoonraker]]
+[[images/install/kiauh_install_moonraker.PNG|alt=kiauhinstallmoonraker]]
 
 Es wird die installierte python version überprüft und die Frage zur moonraker instanz beantworten
 wir mit Y. Wie vorhin bei klipper wird jetzt moonraker sowie dieverse andere Pakete heruntergeladen
@@ -40,7 +40,7 @@ Und schon befinden wir uns wieder im Installationsmenü.
 
 Jetzt wählen wir das GUI (fluidd, Punkt 4) aus. Diverse Pakete werden heruntergeladen.
 
-[[../blob/main/images/kiau_install_fluidd.PNG|alt=kiauhinstallfluidd]]
+[[images/install/kiau_install_fluidd.PNG|alt=kiauhinstallfluidd]]
 
 Die Frage können wir mit N beantworten, da wir sowieso eine eigene Konfiguration verwenden,
 in der diese Macros schon vorhanden sind. Jetzt wird fluidd heruntergeladen und installiert.
