@@ -1,4 +1,4 @@
-<img src="/images/flags/gb.png" width="80">
+<img src="images/flags/gb.png" width="80">
 
 ## 🎡 Setup
 
@@ -17,7 +17,7 @@
 * **[👪 Wiki ToDo list](ToDo)**
 
 ***
-<img src="/images/flags/de.png" width="80">
+<img src="images/flags/de.png" width="80">
 
 ## 🎡 Einrichtung
 
