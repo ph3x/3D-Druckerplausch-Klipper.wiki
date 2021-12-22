@@ -11,10 +11,12 @@ Nun dauert es einen kleinen Moment, da die Firmware neu kompiliert wird.
 
 Dann wählen wir die Optionen wie auf dem nächsten Screenshot
 
-```Flash MCU -> 1) Regular flashing method
+```
+Flash MCU -> 1) Regular flashing method
 How is the controller board connected to the host? -> 1) USB
 Make sure to select the correct MCU -> 1) /dev/serial/by-id/BLAAAAAAAAAAAAAAH
-Continue -> Y```
+Continue -> Y
+```
 
 <!--- [[images/install/kiauh_select_controller.PNG|alt=kiauhstartselect]]  We might include this later on -->
 
